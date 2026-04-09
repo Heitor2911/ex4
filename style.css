@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #222;
+    color: white;
+    font-family: 'Arial Black', sans-serif;
+    transition: all 0.5s ease;
+}
+
+/* Estágio Super Saiyajin (Classe que o JS vai aplicar) */
+body.ssj {
+    background-color: #4a3c00; /* Fundo escuro amarelado */
+    animation: tremer 0.1s infinite; /* Tela vibrando de poder */
+}
+
+.container {
+    text-align: center;
+}
+
+button {
+    padding: 20px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #333;
+    color: gold;
+    border: 4px solid gold;
+    border-radius: 50px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+/* Botão quando transformado */
+body.ssj button {
+    background-color: gold;
+    color: #000;
+    box-shadow: 0 0 30px #fff700;
+    border-color: #fff;
+}
